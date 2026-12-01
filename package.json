@@ -35,14 +35,14 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.55.0",
+    "@playwright/test": "^1.65.1",
     "elm": "^0.19.1-6",
     "elm-format": "^0.8.8",
     "elm-review": "^2.13.5",
-    "eslint": "^10.14.0",
-    "globals": "^17.13.0",
-    "prettier": "^3.9.10",
-    "vite": "^7.1.0"
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1",
+    "vite": "^8.4.0"
   },
   "allowScripts": {
     "elm@0.19.1-6": true,
